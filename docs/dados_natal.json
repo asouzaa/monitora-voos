@@ -35,10 +35,10 @@
   "resumo": {
     "menor_preco_historico": 1556.0,
     "ultimo_menor_preco": 3714.0,
-    "data_ultima_consulta": "2026-12-04T08:50:31+00:00",
+    "data_ultima_consulta": "2026-12-04T18:23:03+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-04T08:50:31+00:00",
     "quantidade_ofertas_vistas": 36106,
-    "status": "sem queda"
+    "status": "erro: NAT 2026-12-29/2027-01-06: Extra data: line 1 column 234 (char 233); NAT 2026-12-29/2027-01-07: Extra data: line 1 column 234 (char 233); NAT 2026-12-30/2027-01-06: Google Flights "
   },
   "ofertas": [
     {
@@ -2058,5 +2058,5 @@
     "arquivo": "monitoramento_natal.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-04T08:58:01+00:00"
+  "gerado_em": "2026-12-04T18:37:38+00:00"
 }
