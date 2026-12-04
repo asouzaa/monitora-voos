@@ -34,85 +34,85 @@
   },
   "resumo": {
     "menor_preco_historico": 1556.0,
-    "ultimo_menor_preco": 2649.0,
-    "data_ultima_consulta": "2026-12-03T11:55:30+00:00",
-    "data_ultima_consulta_bem_sucedida": "2026-12-03T11:55:30+00:00",
-    "quantidade_ofertas_vistas": 36086,
+    "ultimo_menor_preco": 3714.0,
+    "data_ultima_consulta": "2026-12-04T08:50:31+00:00",
+    "data_ultima_consulta_bem_sucedida": "2026-12-04T08:50:31+00:00",
+    "quantidade_ofertas_vistas": 36106,
     "status": "sem queda"
   },
   "ofertas": [
     {
-      "identificador": "ed91da63615a6ff8",
+      "identificador": "6de6d3cd9aea3c5f",
       "companhia": "Gol",
-      "partida_ida": "2026-12-30T05:50:00",
-      "chegada_ida": "2026-12-31T01:15:00",
-      "conexoes_ida": 3,
-      "duracao_ida": "PT19H25M",
-      "partida_volta": "2027-01-08T03:20:00",
-      "chegada_volta": "2027-01-08T17:50:00",
-      "conexoes_volta": 1,
-      "duracao_volta": "PT14H30M",
-      "preco_total": 2649.0,
+      "partida_ida": "2026-12-29T03:20:00",
+      "chegada_ida": "2026-12-29T16:15:00",
+      "conexoes_ida": 2,
+      "duracao_ida": "PT12H55M",
+      "partida_volta": "2027-01-07T03:40:00",
+      "chegada_volta": "2027-01-07T23:40:00",
+      "conexoes_volta": 3,
+      "duracao_volta": "PT20H0M",
+      "preco_total": 3714.0,
       "moeda": "BRL",
       "queda_detectada": false
     },
     {
-      "identificador": "524dbcc7d147df8d",
+      "identificador": "c3d0ba9f014813b2",
       "companhia": "Gol",
-      "partida_ida": "2026-12-30T05:50:00",
-      "chegada_ida": "2026-12-31T01:15:00",
-      "conexoes_ida": 3,
-      "duracao_ida": "PT19H25M",
-      "partida_volta": "2027-01-08T18:15:00",
-      "chegada_volta": "2027-01-09T02:35:00",
-      "conexoes_volta": 1,
-      "duracao_volta": "PT8H20M",
-      "preco_total": 2649.0,
+      "partida_ida": "2026-12-29T03:20:00",
+      "chegada_ida": "2026-12-29T16:15:00",
+      "conexoes_ida": 2,
+      "duracao_ida": "PT12H55M",
+      "partida_volta": "2027-01-07T03:40:00",
+      "chegada_volta": "2027-01-07T23:40:00",
+      "conexoes_volta": 3,
+      "duracao_volta": "PT20H0M",
+      "preco_total": 3714.0,
       "moeda": "BRL",
       "queda_detectada": false
     },
     {
-      "identificador": "0cf56c3302339e8b",
+      "identificador": "edf66025351d456c",
       "companhia": "Gol",
-      "partida_ida": "2026-12-30T05:50:00",
-      "chegada_ida": "2026-12-31T01:15:00",
-      "conexoes_ida": 3,
-      "duracao_ida": "PT19H25M",
-      "partida_volta": "2027-01-08T03:20:00",
-      "chegada_volta": "2027-01-08T17:50:00",
-      "conexoes_volta": 1,
-      "duracao_volta": "PT14H30M",
-      "preco_total": 2649.0,
+      "partida_ida": "2026-12-29T03:20:00",
+      "chegada_ida": "2026-12-29T16:15:00",
+      "conexoes_ida": 2,
+      "duracao_ida": "PT12H55M",
+      "partida_volta": "2027-01-07T03:40:00",
+      "chegada_volta": "2027-01-07T23:40:00",
+      "conexoes_volta": 3,
+      "duracao_volta": "PT20H0M",
+      "preco_total": 3714.0,
       "moeda": "BRL",
       "queda_detectada": false
     },
     {
-      "identificador": "4051ba53fda8c089",
+      "identificador": "3b05aee127eebc0b",
       "companhia": "Gol",
-      "partida_ida": "2026-12-30T05:50:00",
-      "chegada_ida": "2026-12-31T01:15:00",
+      "partida_ida": "2026-12-29T03:20:00",
+      "chegada_ida": "2026-12-29T16:15:00",
       "conexoes_ida": 3,
-      "duracao_ida": "PT19H25M",
-      "partida_volta": "2027-01-08T18:15:00",
-      "chegada_volta": "2027-01-09T02:35:00",
-      "conexoes_volta": 1,
-      "duracao_volta": "PT8H20M",
-      "preco_total": 2649.0,
+      "duracao_ida": "PT12H55M",
+      "partida_volta": "2027-01-07T03:40:00",
+      "chegada_volta": "2027-01-07T23:40:00",
+      "conexoes_volta": 3,
+      "duracao_volta": "PT20H0M",
+      "preco_total": 3714.0,
       "moeda": "BRL",
       "queda_detectada": false
     },
     {
-      "identificador": "312920e8d0b6b19f",
+      "identificador": "282ce474f1e05793",
       "companhia": "Gol",
-      "partida_ida": "2026-12-30T05:50:00",
-      "chegada_ida": "2026-12-31T01:15:00",
+      "partida_ida": "2026-12-29T03:20:00",
+      "chegada_ida": "2026-12-29T16:15:00",
       "conexoes_ida": 3,
-      "duracao_ida": "PT19H25M",
-      "partida_volta": "2027-01-08T03:20:00",
-      "chegada_volta": "2027-01-08T17:50:00",
-      "conexoes_volta": 1,
-      "duracao_volta": "PT14H30M",
-      "preco_total": 2649.0,
+      "duracao_ida": "PT12H55M",
+      "partida_volta": "2027-01-07T03:40:00",
+      "chegada_volta": "2027-01-07T23:40:00",
+      "conexoes_volta": 3,
+      "duracao_volta": "PT20H0M",
+      "preco_total": 3714.0,
       "moeda": "BRL",
       "queda_detectada": false
     }
@@ -121,39 +121,39 @@
     {
       "data_ida": "2026-12-29",
       "data_volta": "2027-01-06",
-      "menor_preco": 3685.0
+      "menor_preco": null
     },
     {
       "data_ida": "2026-12-29",
       "data_volta": "2027-01-07",
-      "menor_preco": 3364.0
+      "menor_preco": 3714.0
     },
     {
       "data_ida": "2026-12-30",
       "data_volta": "2027-01-06",
-      "menor_preco": 3180.0
+      "menor_preco": null
     },
     {
       "data_ida": "2026-12-30",
       "data_volta": "2027-01-07",
-      "menor_preco": 3043.0
+      "menor_preco": null
     },
     {
       "data_ida": "2026-12-29",
       "data_volta": "2027-01-05",
-      "menor_preco": 3843.0
+      "menor_preco": null
     },
     {
       "data_ida": "2026-12-30",
       "data_volta": "2027-01-08",
-      "menor_preco": 2649.0
+      "menor_preco": null
     }
   ],
   "datas_vencedoras": [
     {
-      "data_ida": "2026-12-30",
-      "data_volta": "2027-01-08",
-      "menor_preco": 2649.0
+      "data_ida": "2026-12-29",
+      "data_volta": "2027-01-07",
+      "menor_preco": 3714.0
     }
   ],
   "historico": [
@@ -2046,11 +2046,17 @@
       "menor_preco": 2649.0,
       "queda_detectada": false,
       "quantidade_ofertas": 120
+    },
+    {
+      "consulta_em": "2026-12-04T08:50:31+00:00",
+      "menor_preco": 3714.0,
+      "queda_detectada": false,
+      "quantidade_ofertas": 20
     }
   ],
   "planilha": {
     "arquivo": "monitoramento_natal.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-03T12:04:29+00:00"
+  "gerado_em": "2026-12-04T08:58:01+00:00"
 }
