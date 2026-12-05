@@ -34,85 +34,85 @@
   },
   "resumo": {
     "menor_preco_historico": 1378.0,
-    "ultimo_menor_preco": 2659.0,
-    "data_ultima_consulta": "2026-12-05T12:17:49+00:00",
-    "data_ultima_consulta_bem_sucedida": "2026-12-05T12:17:49+00:00",
-    "quantidade_ofertas_vistas": 42426,
+    "ultimo_menor_preco": 2287.0,
+    "data_ultima_consulta": "2026-12-05T22:24:21+00:00",
+    "data_ultima_consulta_bem_sucedida": "2026-12-05T22:24:21+00:00",
+    "quantidade_ofertas_vistas": 42546,
     "status": "sem queda"
   },
   "ofertas": [
     {
-      "identificador": "e968dad56cccb1f1",
-      "companhia": "Gol",
-      "partida_ida": "2026-12-29T03:20:00",
-      "chegada_ida": "2026-12-29T16:05:00",
-      "conexoes_ida": 2,
-      "duracao_ida": "PT12H45M",
-      "partida_volta": "2027-01-06T16:45:00",
-      "chegada_volta": "2027-01-07T01:50:00",
-      "conexoes_volta": 1,
-      "duracao_volta": "PT9H5M",
-      "preco_total": 2659.0,
-      "moeda": "BRL",
-      "queda_detectada": false
-    },
-    {
-      "identificador": "be92c9b4b9324f8d",
-      "companhia": "Gol",
-      "partida_ida": "2026-12-30T05:50:00",
-      "chegada_ida": "2026-12-31T01:15:00",
-      "conexoes_ida": 2,
-      "duracao_ida": "PT19H25M",
-      "partida_volta": "2027-01-06T16:45:00",
-      "chegada_volta": "2027-01-07T01:50:00",
-      "conexoes_volta": 1,
-      "duracao_volta": "PT9H5M",
-      "preco_total": 2659.0,
-      "moeda": "BRL",
-      "queda_detectada": false
-    },
-    {
-      "identificador": "6238ae93d38d3f4c",
-      "companhia": "Gol",
-      "partida_ida": "2026-12-30T18:35:00",
-      "chegada_ida": "2026-12-31T16:05:00",
-      "conexoes_ida": 2,
-      "duracao_ida": "PT21H30M",
-      "partida_volta": "2027-01-06T16:45:00",
-      "chegada_volta": "2027-01-07T01:50:00",
-      "conexoes_volta": 1,
-      "duracao_volta": "PT9H5M",
-      "preco_total": 2659.0,
-      "moeda": "BRL",
-      "queda_detectada": false
-    },
-    {
-      "identificador": "089b78d15128575d",
-      "companhia": "Azul",
-      "partida_ida": "2026-12-29T18:00:00",
-      "chegada_ida": "2026-12-30T01:30:00",
+      "identificador": "41497d705ec49131",
+      "companhia": "Azul / LATAM",
+      "partida_ida": "2026-12-30T13:20:00",
+      "chegada_ida": "2026-12-30T17:30:00",
       "conexoes_ida": 1,
-      "duracao_ida": "PT7H30M",
+      "duracao_ida": "PT4H10M",
+      "partida_volta": "2027-01-08T11:05:00",
+      "chegada_volta": "2027-01-08T16:05:00",
+      "conexoes_volta": 1,
+      "duracao_volta": "PT5H0M",
+      "preco_total": 2287.0,
+      "moeda": "BRL",
+      "queda_detectada": false
+    },
+    {
+      "identificador": "5cef68cddd751805",
+      "companhia": "Azul",
+      "partida_ida": "2026-12-30T13:20:00",
+      "chegada_ida": "2026-12-30T17:30:00",
+      "conexoes_ida": 1,
+      "duracao_ida": "PT4H10M",
+      "partida_volta": "2027-01-08T09:30:00",
+      "chegada_volta": "2027-01-08T12:10:00",
+      "conexoes_volta": 0,
+      "duracao_volta": "PT2H40M",
+      "preco_total": 2414.0,
+      "moeda": "BRL",
+      "queda_detectada": false
+    },
+    {
+      "identificador": "11dcf36909719b5d",
+      "companhia": "Azul",
+      "partida_ida": "2026-12-30T06:50:00",
+      "chegada_ida": "2026-12-30T11:45:00",
+      "conexoes_ida": 1,
+      "duracao_ida": "PT4H55M",
+      "partida_volta": "2027-01-08T09:30:00",
+      "chegada_volta": "2027-01-08T12:10:00",
+      "conexoes_volta": 0,
+      "duracao_volta": "PT2H40M",
+      "preco_total": 2426.0,
+      "moeda": "BRL",
+      "queda_detectada": false
+    },
+    {
+      "identificador": "23222bb7df7aca44",
+      "companhia": "Azul",
+      "partida_ida": "2026-12-30T18:05:00",
+      "chegada_ida": "2026-12-31T02:25:00",
+      "conexoes_ida": 1,
+      "duracao_ida": "PT8H20M",
+      "partida_volta": "2027-01-08T09:30:00",
+      "chegada_volta": "2027-01-08T12:10:00",
+      "conexoes_volta": 0,
+      "duracao_volta": "PT2H40M",
+      "preco_total": 2426.0,
+      "moeda": "BRL",
+      "queda_detectada": false
+    },
+    {
+      "identificador": "4e7acde53aeda056",
+      "companhia": "Azul",
+      "partida_ida": "2026-12-30T13:20:00",
+      "chegada_ida": "2026-12-30T17:30:00",
+      "conexoes_ida": 1,
+      "duracao_ida": "PT4H10M",
       "partida_volta": "2027-01-07T22:40:00",
       "chegada_volta": "2027-01-08T05:25:00",
       "conexoes_volta": 1,
       "duracao_volta": "PT6H45M",
-      "preco_total": 2789.0,
-      "moeda": "BRL",
-      "queda_detectada": false
-    },
-    {
-      "identificador": "3d84b323d6f29e60",
-      "companhia": "LATAM",
-      "partida_ida": "2026-12-29T21:55:00",
-      "chegada_ida": "2026-12-30T10:10:00",
-      "conexoes_ida": 1,
-      "duracao_ida": "PT12H15M",
-      "partida_volta": "2027-01-07T06:05:00",
-      "chegada_volta": "2027-01-07T16:15:00",
-      "conexoes_volta": 1,
-      "duracao_volta": "PT10H10M",
-      "preco_total": 2790.0,
+      "preco_total": 2442.0,
       "moeda": "BRL",
       "queda_detectada": false
     }
@@ -126,7 +126,7 @@
     {
       "data_ida": "2026-12-29",
       "data_volta": "2027-01-07",
-      "menor_preco": 2789.0
+      "menor_preco": 2453.0
     },
     {
       "data_ida": "2026-12-30",
@@ -136,29 +136,24 @@
     {
       "data_ida": "2026-12-30",
       "data_volta": "2027-01-07",
-      "menor_preco": null
+      "menor_preco": 2442.0
     },
     {
       "data_ida": "2026-12-29",
       "data_volta": "2027-01-05",
-      "menor_preco": null
+      "menor_preco": 2809.0
     },
     {
       "data_ida": "2026-12-30",
       "data_volta": "2027-01-08",
-      "menor_preco": null
+      "menor_preco": 2287.0
     }
   ],
   "datas_vencedoras": [
     {
-      "data_ida": "2026-12-29",
-      "data_volta": "2027-01-06",
-      "menor_preco": 2659.0
-    },
-    {
       "data_ida": "2026-12-30",
-      "data_volta": "2027-01-06",
-      "menor_preco": 2659.0
+      "data_volta": "2027-01-08",
+      "menor_preco": 2287.0
     }
   ],
   "historico": [
@@ -2729,11 +2724,17 @@
       "menor_preco": 2659.0,
       "queda_detectada": false,
       "quantidade_ofertas": 56
+    },
+    {
+      "consulta_em": "2026-12-05T22:24:21+00:00",
+      "menor_preco": 2287.0,
+      "queda_detectada": false,
+      "quantidade_ofertas": 120
     }
   ],
   "planilha": {
     "arquivo": "monitoramento_voos.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-05T12:48:07+00:00"
+  "gerado_em": "2026-12-05T22:31:01+00:00"
 }
