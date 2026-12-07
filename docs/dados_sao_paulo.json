@@ -15,10 +15,10 @@
   "resumo": {
     "menor_preco_historico": 626.0,
     "ultimo_menor_preco": 920.0,
-    "data_ultima_consulta": "2026-12-06T22:28:34+00:00",
+    "data_ultima_consulta": "2026-12-07T14:10:07+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-06T22:28:34+00:00",
     "quantidade_ofertas_vistas": 332,
-    "status": "sem queda"
+    "status": "erro: GRU 2027-03-19/2027-03-23: Extra data: line 1 column 236 (char 235); CGH 2027-03-19/2027-03-23: Extra data: line 1 column 236 (char 235)"
   },
   "ofertas": [
     {
@@ -225,5 +225,5 @@
     "arquivo": "monitoramento_sao_paulo.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-06T22:29:02+00:00"
+  "gerado_em": "2026-12-07T14:10:53+00:00"
 }
