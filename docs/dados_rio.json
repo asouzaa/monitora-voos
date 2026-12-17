@@ -35,10 +35,10 @@
   "resumo": {
     "menor_preco_historico": 1009.0,
     "ultimo_menor_preco": 2794.0,
-    "data_ultima_consulta": "2026-12-16T23:02:32+00:00",
+    "data_ultima_consulta": "2026-12-17T10:24:57+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-16T23:02:32+00:00",
     "quantidade_ofertas_vistas": 39429,
-    "status": "sem queda"
+    "status": "sem ofertas"
   },
   "ofertas": [
     {
@@ -2183,5 +2183,5 @@
     "arquivo": "monitoramento_rio.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-16T23:18:09+00:00"
+  "gerado_em": "2026-12-17T10:29:02+00:00"
 }
