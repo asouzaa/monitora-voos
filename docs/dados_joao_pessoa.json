@@ -35,10 +35,10 @@
   "resumo": {
     "menor_preco_historico": 2034.0,
     "ultimo_menor_preco": 3080.0,
-    "data_ultima_consulta": "2026-12-17T20:16:27+00:00",
+    "data_ultima_consulta": "2026-12-18T01:02:53+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-17T20:16:27+00:00",
     "quantidade_ofertas_vistas": 38765,
-    "status": "sem queda"
+    "status": "erro: JPA 2026-12-29/2027-01-07: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.; JPA 2026-12-30/2027-01-07:"
   },
   "ofertas": [
     {
@@ -2183,5 +2183,5 @@
     "arquivo": "monitoramento_joao_pessoa.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-17T20:24:54+00:00"
+  "gerado_em": "2026-12-18T01:04:49+00:00"
 }
