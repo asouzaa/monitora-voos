@@ -35,10 +35,10 @@
   "resumo": {
     "menor_preco_historico": 1174.0,
     "ultimo_menor_preco": 2935.0,
-    "data_ultima_consulta": "2026-12-18T00:52:12+00:00",
+    "data_ultima_consulta": "2026-12-18T09:54:11+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-18T00:52:12+00:00",
     "quantidade_ofertas_vistas": 38512,
-    "status": "sem queda"
+    "status": "sem ofertas"
   },
   "ofertas": [
     {
@@ -2214,5 +2214,5 @@
     "arquivo": "monitoramento_fortaleza.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-18T01:04:30+00:00"
+  "gerado_em": "2026-12-18T10:02:26+00:00"
 }
