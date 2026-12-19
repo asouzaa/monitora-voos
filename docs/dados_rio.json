@@ -35,10 +35,10 @@
   "resumo": {
     "menor_preco_historico": 1009.0,
     "ultimo_menor_preco": 3497.0,
-    "data_ultima_consulta": "2026-12-19T01:05:19+00:00",
+    "data_ultima_consulta": "2026-12-19T09:34:55+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-19T01:05:19+00:00",
     "quantidade_ofertas_vistas": 39664,
-    "status": "sem queda"
+    "status": "erro: GIG 2026-12-29/2027-01-06: Could not fetch exact shopping results for the requested return leg.; Could not fetch exact shopping results for the requested return leg.; Could not fet"
   },
   "ofertas": [
     {
@@ -2172,5 +2172,5 @@
     "arquivo": "monitoramento_rio.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-19T01:12:17+00:00"
+  "gerado_em": "2026-12-19T09:42:06+00:00"
 }
