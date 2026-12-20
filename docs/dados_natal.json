@@ -35,10 +35,10 @@
   "resumo": {
     "menor_preco_historico": 1556.0,
     "ultimo_menor_preco": 3871.0,
-    "data_ultima_consulta": "2026-12-19T19:20:49+00:00",
+    "data_ultima_consulta": "2026-12-20T00:03:40+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-19T19:20:49+00:00",
     "quantidade_ofertas_vistas": 38299,
-    "status": "sem queda"
+    "status": "erro: NAT 2026-12-29/2027-01-07: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.; NAT 2026-12-30/2027-01-07:"
   },
   "ofertas": [
     {
@@ -2196,5 +2196,5 @@
     "arquivo": "monitoramento_natal.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-19T19:43:13+00:00"
+  "gerado_em": "2026-12-20T00:08:37+00:00"
 }

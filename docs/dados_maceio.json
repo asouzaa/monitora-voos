@@ -35,10 +35,10 @@
   "resumo": {
     "menor_preco_historico": 649.0,
     "ultimo_menor_preco": 3592.0,
-    "data_ultima_consulta": "2026-12-19T19:16:30+00:00",
+    "data_ultima_consulta": "2026-12-20T00:02:34+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-19T19:16:30+00:00",
     "quantidade_ofertas_vistas": 38520,
-    "status": "sem queda"
+    "status": "sem ofertas"
   },
   "ofertas": [
     {
@@ -2208,5 +2208,5 @@
     "arquivo": "monitoramento_maceio.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-19T19:43:08+00:00"
+  "gerado_em": "2026-12-20T00:08:33+00:00"
 }
