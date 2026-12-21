@@ -35,10 +35,10 @@
   "resumo": {
     "menor_preco_historico": 1556.0,
     "ultimo_menor_preco": 4266.0,
-    "data_ultima_consulta": "2026-12-21T11:09:53+00:00",
+    "data_ultima_consulta": "2026-12-21T22:44:45+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-21T11:09:53+00:00",
     "quantidade_ofertas_vistas": 38437,
-    "status": "sem queda"
+    "status": "erro: NAT 2026-12-29/2027-01-06: Could not fetch exact shopping results for the requested return leg.; Could not fetch exact shopping results for the requested return leg.; Could not fet"
   },
   "ofertas": [
     {
@@ -2220,5 +2220,5 @@
     "arquivo": "monitoramento_natal.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-21T11:31:13+00:00"
+  "gerado_em": "2026-12-21T22:52:56+00:00"
 }
