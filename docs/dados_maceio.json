@@ -34,85 +34,85 @@
   },
   "resumo": {
     "menor_preco_historico": 649.0,
-    "ultimo_menor_preco": 3505.0,
-    "data_ultima_consulta": "2026-12-21T00:40:31+00:00",
-    "data_ultima_consulta_bem_sucedida": "2026-12-21T00:40:31+00:00",
-    "quantidade_ofertas_vistas": 38689,
+    "ultimo_menor_preco": 3577.0,
+    "data_ultima_consulta": "2026-12-21T11:04:35+00:00",
+    "data_ultima_consulta_bem_sucedida": "2026-12-21T11:04:35+00:00",
+    "quantidade_ofertas_vistas": 38730,
     "status": "sem queda"
   },
   "ofertas": [
     {
-      "identificador": "af3c451c88130ae0",
-      "companhia": "LATAM / Gol",
-      "partida_ida": "2026-12-30T16:50:00",
-      "chegada_ida": "2026-12-30T23:40:00",
-      "conexoes_ida": 1,
-      "duracao_ida": "PT6H50M",
-      "partida_volta": "2027-01-08T04:10:00",
+      "identificador": "149beeffa49f61a1",
+      "companhia": "Gol",
+      "partida_ida": "2026-12-29T17:25:00",
+      "chegada_ida": "2026-12-30T11:45:00",
+      "conexoes_ida": 3,
+      "duracao_ida": "PT18H20M",
+      "partida_volta": "2027-01-07T21:30:00",
+      "chegada_volta": "2027-01-08T17:50:00",
+      "conexoes_volta": 2,
+      "duracao_volta": "PT20H20M",
+      "preco_total": 3577.0,
+      "moeda": "BRL",
+      "queda_detectada": false
+    },
+    {
+      "identificador": "6165e63146a0dba4",
+      "companhia": "Gol",
+      "partida_ida": "2026-12-29T17:25:00",
+      "chegada_ida": "2026-12-30T11:45:00",
+      "conexoes_ida": 3,
+      "duracao_ida": "PT18H20M",
+      "partida_volta": "2027-01-07T21:30:00",
       "chegada_volta": "2027-01-08T17:50:00",
       "conexoes_volta": 3,
-      "duracao_volta": "PT13H40M",
-      "preco_total": 3505.0,
+      "duracao_volta": "PT20H20M",
+      "preco_total": 3577.0,
       "moeda": "BRL",
       "queda_detectada": false
     },
     {
-      "identificador": "89abda248c5ac52d",
-      "companhia": "LATAM / Gol",
-      "partida_ida": "2026-12-30T16:50:00",
-      "chegada_ida": "2026-12-30T23:40:00",
+      "identificador": "76479efbd1195de5",
+      "companhia": "Gol",
+      "partida_ida": "2026-12-30T03:05:00",
+      "chegada_ida": "2026-12-30T11:45:00",
       "conexoes_ida": 1,
-      "duracao_ida": "PT6H50M",
-      "partida_volta": "2027-01-08T04:10:00",
+      "duracao_ida": "PT8H40M",
+      "partida_volta": "2027-01-08T21:30:00",
+      "chegada_volta": "2027-01-09T17:50:00",
+      "conexoes_volta": 2,
+      "duracao_volta": "PT20H20M",
+      "preco_total": 3989.0,
+      "moeda": "BRL",
+      "queda_detectada": false
+    },
+    {
+      "identificador": "a737311cc3bcabeb",
+      "companhia": "Gol",
+      "partida_ida": "2026-12-30T18:35:00",
+      "chegada_ida": "2026-12-31T11:45:00",
+      "conexoes_ida": 2,
+      "duracao_ida": "PT17H10M",
+      "partida_volta": "2027-01-08T21:30:00",
+      "chegada_volta": "2027-01-09T17:50:00",
+      "conexoes_volta": 2,
+      "duracao_volta": "PT20H20M",
+      "preco_total": 3989.0,
+      "moeda": "BRL",
+      "queda_detectada": false
+    },
+    {
+      "identificador": "ab18a842419562c3",
+      "companhia": "LATAM / Gol",
+      "partida_ida": "2026-12-29T04:45:00",
+      "chegada_ida": "2026-12-29T10:25:00",
+      "conexoes_ida": 1,
+      "duracao_ida": "PT5H40M",
+      "partida_volta": "2027-01-07T21:30:00",
       "chegada_volta": "2027-01-08T17:50:00",
-      "conexoes_volta": 3,
-      "duracao_volta": "PT13H40M",
-      "preco_total": 3505.0,
-      "moeda": "BRL",
-      "queda_detectada": false
-    },
-    {
-      "identificador": "c285d895bf027ad4",
-      "companhia": "LATAM / Gol",
-      "partida_ida": "2026-12-30T16:50:00",
-      "chegada_ida": "2026-12-30T23:40:00",
-      "conexoes_ida": 1,
-      "duracao_ida": "PT6H50M",
-      "partida_volta": "2027-01-08T04:10:00",
-      "chegada_volta": "2027-01-08T17:50:00",
-      "conexoes_volta": 3,
-      "duracao_volta": "PT13H40M",
-      "preco_total": 3505.0,
-      "moeda": "BRL",
-      "queda_detectada": false
-    },
-    {
-      "identificador": "179737a5950d75b4",
-      "companhia": "LATAM / Gol",
-      "partida_ida": "2026-12-30T16:50:00",
-      "chegada_ida": "2026-12-30T23:40:00",
-      "conexoes_ida": 1,
-      "duracao_ida": "PT6H50M",
-      "partida_volta": "2027-01-08T04:40:00",
-      "chegada_volta": "2027-01-09T02:35:00",
-      "conexoes_volta": 3,
-      "duracao_volta": "PT21H55M",
-      "preco_total": 3505.0,
-      "moeda": "BRL",
-      "queda_detectada": false
-    },
-    {
-      "identificador": "a23186f7dfcaa9ed",
-      "companhia": "LATAM / Gol",
-      "partida_ida": "2026-12-30T16:50:00",
-      "chegada_ida": "2026-12-30T23:40:00",
-      "conexoes_ida": 1,
-      "duracao_ida": "PT6H50M",
-      "partida_volta": "2027-01-08T04:40:00",
-      "chegada_volta": "2027-01-09T02:35:00",
-      "conexoes_volta": 3,
-      "duracao_volta": "PT21H55M",
-      "preco_total": 3505.0,
+      "conexoes_volta": 2,
+      "duracao_volta": "PT20H20M",
+      "preco_total": 4002.0,
       "moeda": "BRL",
       "queda_detectada": false
     }
@@ -126,7 +126,7 @@
     {
       "data_ida": "2026-12-29",
       "data_volta": "2027-01-07",
-      "menor_preco": null
+      "menor_preco": 3577.0
     },
     {
       "data_ida": "2026-12-30",
@@ -141,19 +141,19 @@
     {
       "data_ida": "2026-12-29",
       "data_volta": "2027-01-05",
-      "menor_preco": 4593.0
+      "menor_preco": null
     },
     {
       "data_ida": "2026-12-30",
       "data_volta": "2027-01-08",
-      "menor_preco": 3505.0
+      "menor_preco": 3989.0
     }
   ],
   "datas_vencedoras": [
     {
-      "data_ida": "2026-12-30",
-      "data_volta": "2027-01-08",
-      "menor_preco": 3505.0
+      "data_ida": "2026-12-29",
+      "data_volta": "2027-01-07",
+      "menor_preco": 3577.0
     }
   ],
   "historico": [
@@ -2220,11 +2220,17 @@
       "menor_preco": 3505.0,
       "queda_detectada": false,
       "quantidade_ofertas": 29
+    },
+    {
+      "consulta_em": "2026-12-21T11:04:35+00:00",
+      "menor_preco": 3577.0,
+      "queda_detectada": false,
+      "quantidade_ofertas": 41
     }
   ],
   "planilha": {
     "arquivo": "monitoramento_maceio.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-21T00:53:58+00:00"
+  "gerado_em": "2026-12-21T11:31:09+00:00"
 }
