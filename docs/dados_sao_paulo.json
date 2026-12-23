@@ -15,10 +15,10 @@
   "resumo": {
     "menor_preco_historico": 626.0,
     "ultimo_menor_preco": 1135.0,
-    "data_ultima_consulta": "2026-12-23T10:39:47+00:00",
+    "data_ultima_consulta": "2026-12-23T20:58:48+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-23T02:03:10+00:00",
     "quantidade_ofertas_vistas": 704,
-    "status": "sem ofertas"
+    "status": "erro: GRU 2027-03-19/2027-03-23: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
   },
   "ofertas": [
     {
@@ -345,5 +345,5 @@
     "arquivo": "monitoramento_sao_paulo.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-23T10:40:39+00:00"
+  "gerado_em": "2026-12-23T20:59:43+00:00"
 }
