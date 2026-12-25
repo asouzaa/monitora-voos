@@ -15,10 +15,10 @@
   "resumo": {
     "menor_preco_historico": 626.0,
     "ultimo_menor_preco": 1492.0,
-    "data_ultima_consulta": "2026-12-25T01:41:17+00:00",
+    "data_ultima_consulta": "2026-12-25T11:00:54+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-24T21:15:23+00:00",
     "quantidade_ofertas_vistas": 732,
-    "status": "erro: CGH 2027-03-19/2027-03-23: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+    "status": "sem ofertas"
   },
   "ofertas": [
     {
@@ -357,5 +357,5 @@
     "arquivo": "monitoramento_sao_paulo.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-25T01:42:02+00:00"
+  "gerado_em": "2026-12-25T11:01:51+00:00"
 }
