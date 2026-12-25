@@ -35,10 +35,10 @@
   "resumo": {
     "menor_preco_historico": 1556.0,
     "ultimo_menor_preco": 4605.0,
-    "data_ultima_consulta": "2026-12-24T20:57:22+00:00",
+    "data_ultima_consulta": "2026-12-25T01:34:55+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-24T20:57:22+00:00",
     "quantidade_ofertas_vistas": 38658,
-    "status": "sem queda"
+    "status": "erro: NAT 2026-12-29/2027-01-07: Google Flights returned HTTP 429. The request may have been blocked or rate-limited.; NAT 2026-12-30/2027-01-08: Google Flights returned HTTP 429. The re"
   },
   "ofertas": [
     {
@@ -2250,5 +2250,5 @@
     "arquivo": "monitoramento_natal.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-24T21:17:24+00:00"
+  "gerado_em": "2026-12-25T01:41:54+00:00"
 }

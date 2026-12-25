@@ -35,10 +35,10 @@
   "resumo": {
     "menor_preco_historico": 2034.0,
     "ultimo_menor_preco": 4024.0,
-    "data_ultima_consulta": "2026-12-24T21:12:39+00:00",
+    "data_ultima_consulta": "2026-12-25T01:39:47+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-24T21:12:39+00:00",
     "quantidade_ofertas_vistas": 39281,
-    "status": "sem queda"
+    "status": "sem ofertas"
   },
   "ofertas": [
     {
@@ -2244,5 +2244,5 @@
     "arquivo": "monitoramento_joao_pessoa.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-24T21:17:36+00:00"
+  "gerado_em": "2026-12-25T01:42:02+00:00"
 }
