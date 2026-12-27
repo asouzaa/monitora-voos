@@ -15,10 +15,10 @@
   "resumo": {
     "menor_preco_historico": 626.0,
     "ultimo_menor_preco": 1945.0,
-    "data_ultima_consulta": "2026-12-26T20:02:34+00:00",
+    "data_ultima_consulta": "2026-12-27T01:12:24+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-26T10:37:31+00:00",
     "quantidade_ofertas_vistas": 740,
-    "status": "sem ofertas"
+    "status": "erro: GRU 2027-03-19/2027-03-23: Google Flights returned HTTP 429. The request may have been blocked or rate-limited.; CGH 2027-03-19/2027-03-23: Google Flights returned HTTP 429. The re"
   },
   "ofertas": [
     {
@@ -363,5 +363,5 @@
     "arquivo": "monitoramento_sao_paulo.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-26T20:03:28+00:00"
+  "gerado_em": "2026-12-27T01:13:35+00:00"
 }
