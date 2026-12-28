@@ -35,7 +35,7 @@
   "resumo": {
     "menor_preco_historico": 1556.0,
     "ultimo_menor_preco": 5190.0,
-    "data_ultima_consulta": "2026-12-28T01:27:20+00:00",
+    "data_ultima_consulta": "2026-12-28T12:01:40+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-27T10:41:35+00:00",
     "quantidade_ofertas_vistas": 38851,
     "status": "sem ofertas"
@@ -2274,5 +2274,5 @@
     "arquivo": "monitoramento_natal.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-28T01:32:25+00:00"
+  "gerado_em": "2026-12-28T12:06:48+00:00"
 }

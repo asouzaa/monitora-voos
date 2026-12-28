@@ -35,10 +35,10 @@
   "resumo": {
     "menor_preco_historico": 1009.0,
     "ultimo_menor_preco": 3898.0,
-    "data_ultima_consulta": "2026-12-28T01:28:28+00:00",
+    "data_ultima_consulta": "2026-12-28T12:02:47+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-27T10:44:38+00:00",
     "quantidade_ofertas_vistas": 40518,
-    "status": "erro: SDU 2026-12-29/2027-01-06: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed.; GIG 2026-12-30/2027-01-06:"
+    "status": "erro: GIG 2026-12-30/2027-01-08: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
   },
   "ofertas": [
     {
@@ -2268,5 +2268,5 @@
     "arquivo": "monitoramento_rio.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-28T01:32:30+00:00"
+  "gerado_em": "2026-12-28T12:06:54+00:00"
 }
