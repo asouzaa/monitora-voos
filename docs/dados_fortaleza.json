@@ -35,10 +35,10 @@
   "resumo": {
     "menor_preco_historico": 1174.0,
     "ultimo_menor_preco": 4744.0,
-    "data_ultima_consulta": "2026-12-30T10:59:59+00:00",
+    "data_ultima_consulta": "2026-12-30T21:30:12+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-29T21:53:56+00:00",
     "quantidade_ofertas_vistas": 39368,
-    "status": "erro: FOR 2026-12-29/2027-01-06: Google Flights returned HTTP 429. The request may have been blocked or rate-limited.; FOR 2026-12-29/2027-01-07: Google Flights returned HTTP 429. The re"
+    "status": "sem ofertas"
   },
   "ofertas": [
     {
@@ -2310,5 +2310,5 @@
     "arquivo": "monitoramento_fortaleza.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2026-12-30T11:10:46+00:00"
+  "gerado_em": "2026-12-30T21:35:35+00:00"
 }
