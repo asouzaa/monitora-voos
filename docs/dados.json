@@ -35,10 +35,10 @@
   "resumo": {
     "menor_preco_historico": 1378.0,
     "ultimo_menor_preco": 4292.0,
-    "data_ultima_consulta": "2027-01-01T11:30:57+00:00",
+    "data_ultima_consulta": "2027-01-01T21:44:32+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-27T10:32:54+00:00",
     "quantidade_ofertas_vistas": 45254,
-    "status": "sem ofertas"
+    "status": "erro: REC 2026-12-30/2027-01-06: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
   },
   "ofertas": [
     {
@@ -2940,5 +2940,5 @@
     "arquivo": "monitoramento_voos.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2027-01-01T11:39:50+00:00"
+  "gerado_em": "2027-01-01T21:50:56+00:00"
 }

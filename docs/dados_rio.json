@@ -35,10 +35,10 @@
   "resumo": {
     "menor_preco_historico": 1009.0,
     "ultimo_menor_preco": 4416.0,
-    "data_ultima_consulta": "2027-01-01T11:35:39+00:00",
+    "data_ultima_consulta": "2027-01-01T21:47:55+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-29T22:03:35+00:00",
     "quantidade_ofertas_vistas": 40649,
-    "status": "erro: SDU 2026-12-30/2027-01-06: Google Flights returned HTTP 429. The request may have been blocked or rate-limited.; SDU 2026-12-30/2027-01-07: Google Flights returned HTTP 429. The re"
+    "status": "erro: GIG 2026-12-30/2027-01-07: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
   },
   "ofertas": [
     {
@@ -2286,5 +2286,5 @@
     "arquivo": "monitoramento_rio.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2027-01-01T11:40:06+00:00"
+  "gerado_em": "2027-01-01T21:51:11+00:00"
 }
