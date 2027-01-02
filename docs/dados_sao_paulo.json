@@ -15,7 +15,7 @@
   "resumo": {
     "menor_preco_historico": 626.0,
     "ultimo_menor_preco": 972.0,
-    "data_ultima_consulta": "2027-01-02T10:44:40+00:00",
+    "data_ultima_consulta": "2027-01-02T20:16:23+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-29T11:34:35+00:00",
     "quantidade_ofertas_vistas": 760,
     "status": "sem ofertas"
@@ -369,5 +369,5 @@
     "arquivo": "monitoramento_sao_paulo.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2027-01-02T10:45:35+00:00"
+  "gerado_em": "2027-01-02T20:17:11+00:00"
 }
