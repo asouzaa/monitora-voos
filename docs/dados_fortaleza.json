@@ -35,10 +35,10 @@
   "resumo": {
     "menor_preco_historico": 1174.0,
     "ultimo_menor_preco": 4744.0,
-    "data_ultima_consulta": "2027-01-01T21:45:25+00:00",
+    "data_ultima_consulta": "2027-01-02T10:39:22+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-29T21:53:56+00:00",
     "quantidade_ofertas_vistas": 39368,
-    "status": "sem ofertas"
+    "status": "erro: FOR 2026-12-29/2027-01-06: Extra data: line 1 column 234 (char 233); FOR 2026-12-29/2027-01-07: Extra data: line 1 column 234 (char 233); FOR 2026-12-30/2027-01-06: Extra data: lin"
   },
   "ofertas": [
     {
@@ -2310,5 +2310,5 @@
     "arquivo": "monitoramento_fortaleza.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2027-01-01T21:50:59+00:00"
+  "gerado_em": "2027-01-02T10:45:11+00:00"
 }

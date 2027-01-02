@@ -35,10 +35,10 @@
   "resumo": {
     "menor_preco_historico": 649.0,
     "ultimo_menor_preco": 4627.0,
-    "data_ultima_consulta": "2027-01-01T21:46:14+00:00",
+    "data_ultima_consulta": "2027-01-02T10:40:20+00:00",
     "data_ultima_consulta_bem_sucedida": "2026-12-29T21:55:55+00:00",
     "quantidade_ofertas_vistas": 39157,
-    "status": "erro: MCZ 2026-12-30/2027-01-07: Could not find flight data in the HTML response. The page may have been blocked by Google, or the HTML structure has changed."
+    "status": "erro: MCZ 2026-12-29/2027-01-06: Extra data: line 1 column 234 (char 233); MCZ 2026-12-29/2027-01-07: Extra data: line 1 column 234 (char 233); MCZ 2026-12-30/2027-01-07: Extra data: lin"
   },
   "ofertas": [
     {
@@ -2286,5 +2286,5 @@
     "arquivo": "monitoramento_maceio.xlsx",
     "disponivel": true
   },
-  "gerado_em": "2027-01-01T21:51:03+00:00"
+  "gerado_em": "2027-01-02T10:45:17+00:00"
 }
